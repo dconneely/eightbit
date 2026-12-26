@@ -20,3 +20,14 @@ updates:
       timezone: "Europe/London"
     cooldown:
       default-days: 7
+
+  # CI doesn't run the hooks, so run `prek run --all-files` on the branch before merging
+  - package-ecosystem: "pre-commit"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "thursday"
+      time: "20:00"
+      timezone: "Europe/London"
+    cooldown:
+      default-days: 7
