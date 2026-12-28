@@ -1,1 +1,1 @@
-rootProject.name = "play-eightbit"
+rootProject.name = "eightbit"
