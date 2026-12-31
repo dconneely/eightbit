@@ -49,7 +49,7 @@ An emulator for the Zilog Z80 8-bit CPU, to allow machine emulation of the Sincl
   inverted counterparts) may appear as the unknown glyph symbol (e.g. question mark in a diamond).
 - The emulator runs in a terminal on Windows, macOS and Linux, using [JLine](https://jline.org/) for
   raw keyboard input. On Windows, you'll need a version (likely a recent build of Windows 10 or
-  Windows 11) that supports virtual terminal processing (including ANSI escapes for 256-color
+  Windows 11) that supports virtual terminal processing (including ANSI escapes for 256-colour
   terminals).
 - The terminal needs 72 columns, and 31 rows to show everything. With fewer rows, the emulator
   leaves out the blank lines, title, borders and status lines, in that order. Below 24 rows, it

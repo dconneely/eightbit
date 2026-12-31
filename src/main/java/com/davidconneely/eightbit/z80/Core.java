@@ -1274,7 +1274,7 @@ public final class Core {
    * Used by non-indexed instructions to retrieve the value of an 8-bit register.
    *
    * @param r The register to get as a bit-pattern (`(HL)` or `M` pseudo-register is 0b1110).
-   * @return The value gotten from the register.
+   * @return The value read from the register.
    */
   private int getRegister(int r) {
     return switch (r & 0x07) {
